@@ -1,0 +1,30 @@
+body {
+Background-color: grey;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+button { 
+Width: 100px;
+Height: 25px;
+Background-color: yellow;
+Color: black;
+border-radius: 10px;
+}
+
+#count {
+Font-size: 40px;
+Color: Yellow;
+}
+.colorp {
+    margin-top: 50px;
+    color: yellow;
+    margin-bottom: 50px
+}
+form {
+    color: white;
+}
+form > button {
+    width: 200px;
+    margin-top: px;
+}
